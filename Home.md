@@ -9,3 +9,17 @@ wget https://github.com/buonzz/patos/releases/download/v1.0.0/patos.phar
 sudo mv patos.phar /usr/local/bin/patos
 sudo chmod +x /usr/local/bin/patos
 ```
+
+run the sql scripts to create the tables
+```
+patos migrate  > schema.sql
+```
+
+### Usage
+
+parse codes in your repo:
+```
+patos /path/to/your-codebase > result.sql
+```
+
+import the result.sql to your MySQL database.
