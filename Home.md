@@ -23,3 +23,15 @@ patos /path/to/your-codebase > result.sql
 ```
 
 import the result.sql to your MySQL database.
+
+### Examples
+
+Show all different classes
+```
+select distinct name from tbl_class order by name asc;
+```
+
+Show all Constants
+```
+select distinct name from tbl_constant order by name asc;
+```
