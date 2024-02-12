@@ -56,3 +56,8 @@ Show all classes that have `__construct` method
 ```
 select `class` from tbl_method where name='__construct' order by class asc;
 ```
+
+All files that have used the `ENVIRONMENT` constant
+```
+select distinct `file` from tbl_constant where name='ENVIRONMENT' order by `file` asc;
+```
