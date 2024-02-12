@@ -24,7 +24,11 @@ parse codes in your repo:
 patos /path/to/your-codebase > result.sql
 ```
 
-import the result.sql to your MySQL database.
+import the result.sql to your MySQL database
+
+```
+mysql -u root -h 127.0.0.1 -p -D yourdb --force < ./homehub.sql
+```
 
 ### Examples
 
