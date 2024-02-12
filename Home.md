@@ -46,3 +46,13 @@ Show all functions
 ```
 select distinct name from tbl_functions order by name asc;
 ```
+
+Show all methods of a certain class
+```
+select `name` from tbl_method where class='Class1' order by start_line asc;
+```
+
+Show all classes that have `__construct` method
+```
+select `class` from tbl_method where name='__construct' order by class asc;
+```
